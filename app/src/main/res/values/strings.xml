@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">HIND AI CONTROL</string>
+    <string name="accessibility_service_description">تُستخدم هذه الخدمة لتنفيذ نقرة مساعدة يطلبها المستخدم يدوياً داخل التطبيق المحدد. لا تعمل تلقائياً في الخلفية.</string>
+</resources>
